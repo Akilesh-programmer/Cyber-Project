@@ -1,0 +1,6 @@
+{
+  "name": "CyberSentinel — Cyber Crime Investigation & Intelligence Platform",
+  "description": "AI-powered cybercrime investigation command center for FIR management, SHA-256 digital evidence verification, hybrid entity extraction, cross-case link analysis, interactive Cytoscape graphs, and Gemini RAG investigation assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

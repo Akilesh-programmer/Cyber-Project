@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Local database and uploaded evidence (case data must never be committed).
+# Production seeds its own demo data on first start.
+data/
