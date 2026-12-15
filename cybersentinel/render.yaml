@@ -1,9 +1,11 @@
 # Render Blueprint — backend API (+ it also serves the built frontend).
-# Render dashboard -> New -> Blueprint -> pick this repo. See DEPLOYMENT.md.
+# Render dashboard -> New -> Blueprint -> pick this repo -> Blueprint Path: cybersentinel/render.yaml
+# See DEPLOYMENT.md.
 services:
   - type: web
     name: cybersentinel-api
     runtime: node
+    rootDir: cybersentinel   # the app lives in this sub-folder of the repository
     plan: starter            # a persistent disk needs a paid plan; see DEPLOYMENT.md for the free-plan variant
     region: singapore        # closest Render region to India
     buildCommand: npm ci --include=dev && npm run build

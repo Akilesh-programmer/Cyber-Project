@@ -113,7 +113,7 @@ git push -u origin main
 ### 3.1 Recommended method: Blueprint (uses `render.yaml`)
 
 1. In the Render dashboard click **New → Blueprint**.
-2. Connect your GitHub account and select the `cybersentinel` repository.
+2. Connect your GitHub account and select the repository. Set **Blueprint Path** to `cybersentinel/render.yaml`, because the app is in the `cybersentinel/` sub-folder of the repo.
 3. Render reads `render.yaml` and shows one web service, `cybersentinel-api`, with a 1 GB disk.
 4. Render asks for the variables marked `sync: false`:
 
@@ -135,6 +135,7 @@ Use this if you prefer not to use a Blueprint. Choose **New → Web Service** an
 | Name | `cybersentinel-api` |
 | Region | Singapore (closest to India) |
 | Branch | `main` |
+| Root Directory | `cybersentinel` |
 | Runtime | Node |
 | Build Command | `npm ci --include=dev && npm run build` |
 | Start Command | `npm start` |
@@ -208,7 +209,7 @@ Complete section 3 first. Vercel needs the Render URL.
    | Setting | Value |
    |---|---|
    | Framework Preset | Vite |
-   | Root Directory | `./` (the folder containing `package.json`) |
+   | Root Directory | `cybersentinel` (click **Edit** next to Root Directory and select it) |
    | Install Command | `npm install` |
    | Build Command | `npm run build` |
    | Output Directory | `dist` |
